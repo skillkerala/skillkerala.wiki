@@ -2,6 +2,9 @@ Vaisakh KM,
 Research Scholar in Statistics
 University of Calicut
 
+Abhilash Thiruvoth,
+Chemistry
+
 Aswin Sivadas,
 MSc Statistics
 Pune University
@@ -19,8 +22,7 @@ MA Economics, IGNOU
 Dr.A Dhira,j
 Management Studies
 
-Abhilash Thiruvoth,
-Chemistry
+
 
 Akhil MS,
 MSc Physics, Pondicherry Central University

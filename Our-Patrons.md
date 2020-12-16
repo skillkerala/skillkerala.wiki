@@ -31,4 +31,4 @@
 * Pournamy Prasad and Abhilash, Netherlands 
 * Swathi Lal, California
 * Jiji & Dhaneesh, Canada
-* Special thanks to Faisal for designing the logo
+* Faisal, Cochin, Kerala (our designer of the logo)

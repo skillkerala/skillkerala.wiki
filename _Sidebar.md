@@ -1,1 +1,7 @@
-Skill Kerala
+[[About Us|Skill Kerala Free Online Classes]]
+
+[[Our Distinguished Mentors|Our Mentors]]
+
+[[Our Esteemed Teachers|Teaching Team at Skill Kerala]]
+
+[[Who Are We?|Who Are We?]]

@@ -2,6 +2,6 @@
 
 [[Our Distinguished Mentors|Our Mentors]]
 
-[[Our Esteemed Teachers|Teaching Team at Skill Kerala]]
+[[Our Esteemed Teachers|Our Esteemed Teaching Team]]
 
 [[Who Are We?|Who Are We?]]

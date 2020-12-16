@@ -6,6 +6,8 @@ Welcome to the Skill Kerala wiki!
 
 [[Our Esteemed Teachers|Our Esteemed Teaching Team]]
 
+[[Our Patrons|Our Patrons]]
+
 [[Who Are We?|Who Are We?]]
 
 

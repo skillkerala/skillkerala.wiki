@@ -4,7 +4,7 @@ Welcome to the Skill Kerala wiki!
 
 [[Our Distinguished Mentors|Our Mentors]]
 
-[[Our Esteemed Teachers|Teaching Team at Skill Kerala]]
+[[Our Esteemed Teachers|Our Esteemed Teachers]]
 
 [[Who Are We?|Who Are We?]]
 

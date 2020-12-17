@@ -6,7 +6,7 @@
 
 [[Esteemed Teachers|Our Esteemed Teaching Team]]
 
-[[International Mentoring Team|International Mentors of Skill Kerala Students]]
+[[International Mentoring Team|International Mentoring Team]]
 
 [[Technical Support|Our Technical Support]]
 

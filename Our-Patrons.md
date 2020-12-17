@@ -32,3 +32,4 @@
 * Swathi Lal, California
 * Jiji & Dhaneesh, Canada
 * Faisal, Cochin, Kerala (our designer of the logo)
+* Santosh Kumar, Bangalore (our Website dev)

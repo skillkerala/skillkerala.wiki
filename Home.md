@@ -2,15 +2,15 @@
 
 [[About Us|Skill Kerala Free Online Classes]]
 
-[[Our Distinguished Mentors|Our Mentors]]
+[[Distinguished Mentors|Our Mentors]]
 
-[[Our Esteemed Teachers|Our Esteemed Teaching Team]]
+[[Esteemed Teachers|Our Esteemed Teaching Team]]
 
-[[Our Patrons|Our Patrons]]
+[[Patrons|Our Patrons]]
 
-[[International Mentors of Skill Kerala Students|International Mentors of Skill Kerala Students]]
+[[International Mentoring Team|International Mentors of Skill Kerala Students]]
 
-[[Our Technical Support|Our Technical Support]]
+[[Technical Support|Our Technical Support]]
 
 
 

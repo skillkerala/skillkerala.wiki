@@ -30,3 +30,7 @@ City University of New York
 Nisha,
 Graduate Diploma, Mentoring and Professional Leadership, 
 Top Ohomai Institute of Technology, New Zealand
+
+Radhika Puthiyetath
+Columbia University Lede Program
+Fremont, California, USA

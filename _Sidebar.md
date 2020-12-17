@@ -1,6 +1,6 @@
 [[About Us|Skill Kerala Free Online Classes]]
 
-[[Distinguished Mentors|Our Mentors]]
+[[Distinguished Mentors|Distinguished Mentors]]
 
 [[Patrons|Our Patrons]]
 

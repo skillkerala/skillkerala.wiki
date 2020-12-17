@@ -15,6 +15,6 @@ We aim at
 
 * Offering early access to the latest industry trends that they might not always receive in a classroom setting.
 
-* Providing mentorship to inspire and empower learners to be high achievers
+* Providing mentorship to inspire and empower learners to be high achievers.
 
 

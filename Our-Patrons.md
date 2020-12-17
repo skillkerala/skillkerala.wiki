@@ -18,7 +18,7 @@
 * Nanda Kishore, California 
 * Krishnaraj, Bangalore 
 * Arun Kishore & Sheeba Bhaskaran, Australia
-* Prasanth 
+* Prasanth, Bangalore 
 * Prajisha & Sajit, San Jose, California 
 * Preety Ganga, California
 * Joby K George, California

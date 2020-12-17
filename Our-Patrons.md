@@ -12,7 +12,7 @@
 * Amy Lodato, California
 * Nishad Km, New York 
 * Dan Pop, New York 
-* Surabhi Gupta, California 
+* Surbhi Gupta, California 
 * Preethi Pavithran, California
 * Satish, Fremont, California 
 * Nanda Kishore, California 

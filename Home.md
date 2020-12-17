@@ -8,6 +8,8 @@ Welcome to the Skill Kerala wiki!
 
 [[Our Patrons|Our Patrons]]
 
+[[International Mentors of Skill Kerala Students|International Mentors of Skill Kerala Students]]
+
 [[Our Technical Support|Our Technical Support]]
 
 [[Who Are We?|Who Are We?]]

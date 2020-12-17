@@ -1,5 +1,3 @@
-# Mentors
-
 Dr. Arun Sinha
 Former VC, Patna University, India
 

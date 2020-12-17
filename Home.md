@@ -1,7 +1,5 @@
 <img src="https://github.com/SkillKeralaOnline/images/blob/main/Abdul_kalam.jpg">
 
-Welcome to the Skill Kerala wiki!
-
 [[About Us|Skill Kerala Free Online Classes]]
 
 [[Our Distinguished Mentors|Our Mentors]]
